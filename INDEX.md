@@ -2,7 +2,9 @@
 
 ## AI
 
-AI・人工生命・エージェント — 登録資料なし
+AI・人工生命・エージェント
+
+- [2026-12-11 基盤モデルの暴走と封じ込め策（Claude Deep Research）](AI/2026-12-11-foundation-model-dependency-risks-claude.md) — 独立検証未完了
 
 ## Web3
 
