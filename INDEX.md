@@ -6,6 +6,8 @@ AI・人工生命・エージェント
 
 - [2026-12-11 基盤モデルの暴走と封じ込め策（Claude Deep Research）](AI/2026-12-11-foundation-model-dependency-risks-claude.md) — 独立検証未完了
 
+- [2026-12-11 基盤モデル依存における構造的リスクと多層防御（ChatGPT Deep Research）](AI/2026-12-11-foundation-model-dependency-risks-chatgpt.md) — 独立検証未完了
+
 ## Web3
 
 仮想通貨・ブロックチェーン — 登録資料なし
